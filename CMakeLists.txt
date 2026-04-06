@@ -8,6 +8,10 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(test_effective
     src/main.cpp
+    src/input/text_parser.cpp
+    src/core/list_builder.cpp
+    src/codec/binary_serializer.cpp
+    src/utils/list_utils.cpp
 )
 
 if(MSVC)
