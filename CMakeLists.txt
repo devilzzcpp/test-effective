@@ -14,6 +14,8 @@ add_executable(test_effective
     src/utils/list_utils.cpp
 )
 
+target_include_directories(test_effective PRIVATE src)
+
 if(MSVC)
     target_compile_options(test_effective PRIVATE /W4 /permissive-)
 else()
